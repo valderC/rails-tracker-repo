@@ -66,3 +66,21 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+# Gemfile additions
+
+group :development, :test do
+  gem 'rspec-rails', '~> 6.0'
+  gem 'factory_bot_rails'
+  gem 'faker'
+  gem 'pry-rails'
+end
+
+group :test do
+  gem 'shoulda-matchers', '~> 5.0'
+  gem 'database_cleaner-active_record'
+end
+
+# For charts and visualization
+gem 'chartkick'
+gem 'groupdate'
